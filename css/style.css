@@ -111,7 +111,7 @@ a.node:hover, a.node:focus-visible { transform: translate(-2px, -3px) rotate(-.3
 .hero-portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 1.75px solid var(--ink); border-radius: var(--r-hand); background: var(--card-2); }
 
 /* the hero graph: a root portrait, four branch labels, five sketches */
-.graph { position: relative; height: 680px; }
+.graph { position: relative; height: 790px; }
 .gnode { position: absolute; left: var(--x); top: var(--y); text-decoration: none; touch-action: none; cursor: grab; opacity: 0; transition: opacity .5s var(--ease); z-index: 1; }
 .graph.ready .gnode { opacity: 1; transition-delay: calc(var(--i) * 90ms); }
 .gnode.dragging { cursor: grabbing; z-index: 3; }

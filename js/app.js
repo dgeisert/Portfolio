@@ -21,15 +21,16 @@
   const ORDER = HOME.protos.concat(HOME.games, ["jamference", "kitty-kingdom", "ninja-legends"]);
   // the hero graph: branch labels, each wired to one or two sketches. x and y are % of the graph area.
   const HERO = [
-    { label: "Prototypes", href: "#prototypes", x: 24, y: 12, kids: [
+    { label: "Prototypes", href: "#prototypes", x: 24, y: 10, kids: [
       { slug: "orion-ar-glasses", title: "Orion AR messaging", note: "tested on the glasses themselves", x: 47, y: 0 },
-      { slug: "object-locking-ai", title: "Object locking AI", note: "Meta Connect demo in 3 months", x: 75, y: 14 } ] },
-    { label: "Video", href: "#video", x: 28, y: 41, kids: [
-      { slug: "speakeasy-revenge", title: "Speakeasy Revenge", note: "an AI feature film in 5 weeks", href: "#video", x: 47, y: 35 } ] },
-    { label: "AI products", href: "#prototypes", x: 26, y: 63, kids: [
-      { slug: "story-machine-ai", title: "Story Machine AI", note: "one-line idea to finished film", x: 75, y: 52 } ] },
-    { label: "AI games", href: "#games", x: 22, y: 86, kids: [
-      { slug: "cursor-party", title: "Cursor Party", note: "a game built in 2.5 hours", x: 47, y: 70 } ] },
+      { slug: "object-locking-ai", title: "Object locking AI", note: "Meta Connect demo in 3 months", x: 75, y: 10 } ] },
+    { label: "Video", href: "#video", x: 28, y: 38, kids: [
+      { slug: "speakeasy-revenge", title: "Speakeasy Revenge", note: "an AI feature film in 5 weeks", href: "#video", x: 47, y: 29 } ] },
+    { label: "AI products", href: "#prototypes", x: 26, y: 58, kids: [
+      { slug: "story-machine-ai", title: "Story Machine AI", note: "one-line idea to finished film", x: 75, y: 47 } ] },
+    { label: "AI games", href: "#games", x: 22, y: 82, kids: [
+      { slug: "flicksync", title: "Flicksync", note: "your voice is the controller", x: 47, y: 66 },
+      { slug: "hexagon-tactics", title: "Hexagon Tactics", note: "AI draws every unit as you play", x: 75, y: 75 } ] },
   ];
 
   // ---------- building blocks ----------
