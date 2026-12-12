@@ -3,11 +3,12 @@
 A plain HTML/CSS/JS portfolio with no build step, hosted on GitHub Pages.
 
 ```
-index.html        Home page (what I bring, case studies, games, Jamference, products & films, about)
+index.html        Home page (hero graph, prototypes, film and video, AI games, Jamference, about)
 project.html      Case-study page. Opened as project.html?p=<slug>
-js/data.js        ALL CONTENT: projects, awards and links. Edit this file to update the site.
-js/app.js         Rendering, image fallbacks, YouTube embeds, nav and mobile menu
-css/style.css     Styles: layout and components first, theme colours and type at the end
+js/data.js        ALL CONTENT: projects, awards and links. Edit this file to update the text of a project.
+js/app.js         Rendering, the hand-drawn wires between nodes, image fallbacks, YouTube embeds, nav
+css/style.css     Sketchbook theme: colours and type at the top, then layout and components
+assets/fonts/     Self-hosted fonts (Shantell Sans for handwriting, Atkinson Hyperlegible Next for body text)
 resume/           David_Geisert_Resume.pdf (linked from the nav)
 assets/img/       Local images (see below)
 CNAME             portfolio.geisert.me (needed for the custom domain)
@@ -15,7 +16,23 @@ CNAME             portfolio.geisert.me (needed for the custom domain)
 
 ## Add a project
 
-Add an object to `projects` in `js/data.js`. If you include `body` (HTML), it gets a case-study page. Without one, the card links straight to the first entry in `links`. Set `featured: true` on a game to put it in the large top grid. Set `caseOrder` (plus optional `company`, `role`, `team`, `timeline`, `outcome`) to show a project in "Selected case studies".
+Add an object to `projects` in `js/data.js`. If you include `body` (HTML), it gets a case-study page. Without one, the card links straight to the first entry in `links`.
+
+## Choose what the home page shows
+
+The home page shows a chosen set of projects, not everything in `data.js`. The lists are at the top of `js/app.js`:
+
+- `HOME.protos`, `HOME.filmLead`, `HOME.films` and `HOME.games` are the slugs shown in each section, in order.
+- `HERO` is the node graph at the top: four branch labels, each wired to one or two projects, with `x` and `y` as a percentage of the graph area.
+- `ORDER` is the previous / next order on case-study pages.
+
+A project left out of these lists keeps its case-study page and can still be linked to.
+
+## How the sketch style works
+
+- Any element with class `node` gets a hand-drawn outline.
+- A container with `data-graph data-wire="chain"` wires its nodes together in order. `data-wire="grid"` wires the section heading to the first card, along the first row, then down each column.
+- Motion is switched off for visitors who ask their system to reduce it.
 
 ## Images to copy over from the Lovable project
 

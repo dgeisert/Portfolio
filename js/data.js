@@ -10,13 +10,13 @@ const ITCH = "https://img.itch.zone/";
 
 window.PORTFOLIO = {
   recognition: [
-    { title: "Digital Champion of the Year 2026", by: "Camden Digital Inclusion", note: "For my AI talks to the Camden community." },
     { title: "Winner, Multimodal AI", by: "AI Tinkerers Demopalooza · MongoDB.local London · Oct 2025", note: "Made a music video live on stage in a 5-minute speed run.", link: "https://www.linkedin.com/posts/dgeisert_story-machine-activity-7381691095761489920-B397" },
+    { title: "Digital Champion of the Year 2026", by: "Camden Digital Inclusion", note: "For my AI talks to the Camden community." },
     { title: "4th place", by: "Cursor 2.5-hour Hackathon · London · Sep 2025", note: "Cursor Party, a party-based survivor-like.", link: "project.html?p=cursor-party" },
-    { title: "1st overall, plus Use of AI and Polish", by: "Jamference #3 · Nov 2026", note: "Starry Meows, 1st of 27 entries.", link: "project.html?p=starry-meows" },
-    { title: "Most Fun entry", by: "Jamference #1 · Oct 2026", note: "Kitty Kingdom, rated the most fun game of the jam.", link: "project.html?p=kitty-kingdom" },
     { title: "Double winner", by: "Creating Reality Hackathon · USC · Mar 2018", note: "Flicksync: ML & AI and Innovative Entertainment.", link: "project.html?p=flicksync" },
     { title: "7th place", by: "Hugging Face Open Source AI Game Jam · 2023", note: "Hexagon Tactics, with AI-generated units in real time.", link: "project.html?p=hexagon-tactics" },
+    { title: "1st overall, plus Use of AI and Polish", by: "Jamference #3 · Nov 2026", note: "Starry Meows, 1st of 27 entries.", link: "project.html?p=starry-meows" },
+    { title: "Most Fun entry", by: "Jamference #1 · Oct 2026", note: "Kitty Kingdom, rated the most fun game of the jam.", link: "project.html?p=kitty-kingdom" },
   ],
 
   projects: [
