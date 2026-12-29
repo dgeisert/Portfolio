@@ -9,7 +9,7 @@ js/data.js        ALL CONTENT: projects, awards and links. Edit this file to upd
 js/app.js         Rendering, the hand-drawn wires between nodes, image fallbacks, YouTube embeds, nav
 css/style.css     Sketchbook theme: colours and type at the top, then layout and components
 assets/fonts/     Self-hosted fonts (Shantell Sans for handwriting, Atkinson Hyperlegible Next for body text)
-resume/           David_Geisert_Resume.pdf (linked from the nav)
+resume/           David_Geisert_Resume.pdf (linked from intro.html), plus _Product and _Engineering versions (linked from the nav)
 assets/img/       Local images (see below)
 CNAME             portfolio.geisert.me (needed for the custom domain)
 ```
@@ -22,7 +22,7 @@ Add an object to `projects` in `js/data.js`. If you include `body` (HTML), it ge
 
 The home page shows a chosen set of projects, not everything in `data.js`. The lists are at the top of `js/app.js`:
 
-- `HOME.protos`, `HOME.filmLead`, `HOME.films` and `HOME.games` are the slugs shown in each section, in order.
+- `HOME.products`, `HOME.meta`, `HOME.filmLead`, `HOME.films` and `HOME.games` are the slugs shown in each section, in order.
 - `HERO` is the node graph at the top: four branch labels, each wired to one or two projects, with `x` and `y` as a percentage of the graph area.
 - `ORDER` is the previous / next order on case-study pages.
 
@@ -46,7 +46,7 @@ These five images exist only in the Lovable project. Until you add them, the sit
 | `liftednews.jpg` | /assets/liftednews-DWtpbrMG.jpg |
 | `playmachine.jpg` | /assets/playmachine-D107z2nW.jpg |
 
-Also add `og.jpg` (1200×630), the social preview image used when the link is shared. A screenshot of the hero works well.
+`og.jpg` (1200×630) is the social preview image used when the link is shared.
 
 Game images are hotlinked from itch.io and geisert.me, so they update when you change them there.
 

@@ -15,7 +15,8 @@ window.PORTFOLIO = {
     { title: "4th place", by: "Cursor 2.5-hour Hackathon · London · Sep 2025", note: "Cursor Party, a party-based survivor-like.", link: "project.html?p=cursor-party" },
     { title: "Double winner", by: "Creating Reality Hackathon · USC · Mar 2018", note: "Flicksync: ML & AI and Innovative Entertainment.", link: "project.html?p=flicksync" },
     { title: "7th place", by: "Hugging Face Open Source AI Game Jam · 2023", note: "Hexagon Tactics, with AI-generated units in real time.", link: "project.html?p=hexagon-tactics" },
-    { title: "1st overall, plus Use of AI and Polish", by: "Jamference #3 · Nov 2026", note: "Starry Meows, 1st of 27 entries.", link: "project.html?p=starry-meows" },
+    { title: "1st overall, plus Use of AI and Polish", by: "Jamference #3 · Nov 2026", note: "Starry Meows, 1st of 26 entries.", link: "project.html?p=starry-meows" },
+    { title: "2nd overall", by: "Jamference #4 · Nov 2026", note: "London Overgrown, 2nd of 32 entries.", link: "project.html?p=london-overgrown" },
     { title: "Most Fun entry", by: "Jamference #1 · Oct 2026", note: "Kitty Kingdom, rated the most fun game of the jam.", link: "project.html?p=kitty-kingdom" },
   ],
 
@@ -44,7 +45,7 @@ window.PORTFOLIO = {
     },
     {
       slug: "starry-meows",
-      caseOrder: 2, company: "Jamference #3 → gallery expansion", role: "Solo: game design, art direction, playtesting and music (all code written by an AI agent)", team: "Me + Claude (Cowork)", timeline: "2-day jam build, then two weeks of updates", outcome: "1st of 27 at Jamference #3, plus Use of AI and Polish; then grew into a 20-painting gallery with 133 stars", kind: "game", featured: true, year: "2026",
+      caseOrder: 2, company: "Jamference #3 → gallery expansion", role: "Solo: game design, art direction, playtesting and music (all code written by an AI agent)", team: "Me + Claude (Cowork)", timeline: "2-day jam build, then two weeks of updates", outcome: "1st of 26 at Jamference #3, plus Use of AI and Polish; then grew into a 20-painting gallery with 133 stars", kind: "game", featured: true, year: "2026",
       title: "Starry Meows", award: "1st overall · Jamference #3",
       blurb: "A 3D platformer painted in the style of Van Gogh's The Starry Night, built from about 600,000 moving brush strokes.",
       tags: ["3D platformer", "Art direction", "AI-assisted", "No text"],
@@ -145,9 +146,9 @@ window.PORTFOLIO = {
         <img src="devlogs/starry-meows/img/great-wave-fractal-foam.jpg" alt="The final wave: white fractal triangle claws along a dark blue crest">
 
         <h3>Player testing &amp; results</h3>
-        <p>Jamference entries are rated by the other entrants on Fun, AI Use, Polish and Theme, and I play every entry on video. Starry Meows came <b>1st overall out of 27 entries</b> (4.23 average across 222 ratings), and won both <b>Use of AI</b> and <b>Polish</b>. It was 2nd for Theme and 3rd for Fun.</p>
+        <p>Jamference entries are rated by the other entrants on Fun, AI Use, Polish and Theme, and I play every entry on video. Starry Meows came <b>1st overall out of 26 entries</b> (4.23 average across 222 ratings), and won both <b>Use of AI</b> and <b>Polish</b>. It was 2nd for Theme and 3rd for Fun.</p>
         <img src="devlogs/starry-meows/img/jamference-3-results.png" alt="Jamference #3 results: Starry Meows 1st overall with 4.229, also winning Use of AI and Polish">
-        <p class="note">Jamference #3 results: 27 entries, 222 ratings.</p>
+        <p class="note">Jamference #3 results: 26 entries, 222 ratings.</p>
         <p>Fun was its weakest category, which matches what I saw when I played it. The look pulls people in, but the platforming had rough edges: the camera turned too fast, the firefly timer was far too generous, a star could be reached without trying, and it was too easy to walk off a ledge by accident. Most of the post-jam work went into exactly those: mouse look, ledge assists, harder and more varied courses.</p>
 
         <h3>What I learned</h3>
@@ -161,7 +162,7 @@ window.PORTFOLIO = {
     },
     {
       slug: "kitty-kingdom",
-      caseOrder: 6, company: "Jamference #1 → full game", role: "Solo: design, art direction, playtesting and balance", team: "Just me, directing Claude (code and art) and Suno (music)", timeline: "One-week jam (Oct 2026), then 4 weeks of near-daily updates", outcome: "Rated Most Fun of the jam (#4 of 37 overall); rebuilt as a roguelite with an 18-land campaign and Windows, Mac and Steam Deck builds", kind: "game", featured: true, year: "2026",
+      caseOrder: 6, company: "Jamference #1 → full game", role: "Solo: design, art direction, playtesting and balance", team: "Just me, directing Claude (code and art) and Suno (music)", timeline: "One-week jam (Oct 2026), then 4 weeks of near-daily updates", outcome: "Rated Most Fun of the jam (#4 of 35 overall); rebuilt as a roguelite with an 18-land campaign and Windows, Mac and Steam Deck builds", kind: "game", featured: true, year: "2026",
       title: "Kitty Kingdom: And the Robot Menace", award: "Most Fun · Jamference #1",
       blurb: "A roguelite hex tower-defence game: build by day, fight off an army of cleaning robots by night.",
       tags: ["Tower defence", "Roguelite", "Deck-building", "Hex"],
@@ -177,7 +178,7 @@ window.PORTFOLIO = {
 
         <h3>The brief</h3>
         <ul>
-          <li><b>Jam:</b> Jamference #1, one week (2 to 9 October 2026), 37 entries, rated by the other entrants.</li>
+          <li><b>Jam:</b> Jamference #1, one week (2 to 9 October 2026), 35 entries, rated by the other entrants.</li>
           <li><b>Theme:</b> Cat and Robot. <b>Mandatory restriction:</b> Movement Input Only, so no attack button and no clickable menus.</li>
           <li><b>Team and role:</b> solo. Design, direction, playtesting and balance were mine. Claude wrote the code and drew the art; Suno made the music.</li>
         </ul>
@@ -227,7 +228,7 @@ window.PORTFOLIO = {
 
         <h3>Player testing and results</h3>
         <ul>
-          <li><b>Most Fun</b> of Jamference #1 (4.43), <b>#4 overall</b> of 37 entries, and #3 for Use of AI, all rated by the other entrants.</li>
+          <li><b>Most Fun</b> of Jamference #1 (4.43), <b>#4 overall</b> of 35 entries, and #3 for Use of AI, all rated by the other entrants.</li>
           <li>Every common request from the jam comments made it into the full version: a shorter structure, separate music and sound volume, zoom, clearer upgrade information, more music, and a Mac build.</li>
           <li>Anonymous telemetry tracks each tutorial step. It's what caught players skipping the old welcome page.</li>
         </ul>
@@ -242,8 +243,8 @@ window.PORTFOLIO = {
     },
     {
       slug: "london-overgrown",
-      caseOrder: 3, company: "Jamference #4", role: "Solo: game design, creative direction, AI direction and playtesting", team: "Me + Claude (Cowork)", timeline: "5 days (13–17 Nov 2026)", outcome: "An open-world RPG of the real Zone 1: 12 factions, ~75 characters, 100 hidden lucky cats", kind: "game", featured: true, year: "2026",
-      title: "London Overgrown: The Pigeon Post", award: "Jamference #4 · Solarpunk",
+      caseOrder: 3, company: "Jamference #4", role: "Solo: game design, creative direction, AI direction and playtesting", team: "Me + Claude (Cowork)", timeline: "5 days (13–17 Nov 2026)", outcome: "2nd of 32 at Jamference #4; an open-world RPG of the real Zone 1: 12 factions, ~75 characters, 100 hidden lucky cats", kind: "game", featured: true, year: "2026",
+      title: "London Overgrown: The Pigeon Post", award: "2nd overall · Jamference #4",
       blurb: "A pixel-art cycling RPG in a real, overgrown Zone 1 London built from OpenStreetMap. Carry the post between walled factions and get them all into one room.",
       tags: ["Open world", "Narrative RPG", "Real-world map", "AI-assisted", "Browser"],
       image: "devlogs/london-overgrown/img/cover.gif",
@@ -308,7 +309,7 @@ window.PORTFOLIO = {
         <p class="note">Nan, the postmistress, at the British Library: the first conversation.</p>
 
         <h3>Player testing &amp; results</h3>
-        <p>Jamference ratings (Fun, AI Use, Polish, Theme) open once submissions close on 20 November. I'll add the results and player quotes here. I playtested every build, a few friends played it, and the Jamference Discord community played some of the earliest builds and told me what confused them. The story bot covered the rest: it reaches every ending and wins about 60% of its runs with random choices.</p>
+        <p>Jamference entries are rated by the other entrants on Fun, AI Use, Polish and Theme. London Overgrown came <b>2nd overall of 32 entries</b> at Jamference #4 (4.188). I playtested every build, a few friends played it, and the Jamference Discord community played some of the earliest builds and told me what confused them. The story bot covered the rest: it reaches every ending and wins about 60% of its runs with random choices.</p>
         <p>What my own playtests changed: the map gaps, the empty lots, the characters (given more detailed faces on day 5 so they read at pixel scale), quest markers over heads, and a tutorial that teaches every control as a stamped "Courier's Certificate" from Nan and her pigeon.</p>
         <img src="devlogs/london-overgrown/img/zone1-map-factions.jpg" alt="The Zone 1 map with faction territories and bike shops marked">
 
@@ -628,7 +629,7 @@ window.PORTFOLIO = {
     /* ---------------- PROFESSIONAL ---------------- */
     {
       slug: "jamference",
-      caseOrder: 1, company: "Jamference", role: "Founder & host: briefs, rubric, Discord community, video feedback on every entry, and a game of my own every round", team: "Solo organiser", timeline: "Fortnightly since Oct 2026", outcome: "112 games in four rounds; 876 player ratings (about 9 per game); a playthrough video for every rated entry", kind: "pro", year: "2026",
+      caseOrder: 1, company: "Jamference", role: "Founder & host: briefs, rubric, Discord community, video feedback on every entry, and a game of my own every round", team: "Solo organiser", timeline: "Fortnightly since Oct 2026", outcome: "215 games in six rounds; 1,698 player ratings (about 8 per game); a playthrough video for every rated entry", kind: "pro", year: "2026",
       title: "Jamference", award: "Founder & host",
       blurb: "A free, fortnightly AI game jam where every brief pairs a theme with a design restriction, the players rate the games, and every entry gets a video playthrough from me.",
       tags: ["Game jam", "Creative facilitation", "Community", "Playtesting at scale"],
@@ -639,7 +640,7 @@ window.PORTFOLIO = {
         { label: "Discord", url: "https://discord.gg/Z99aJaBMQj" }
       ],
       body: `
-        <p class="lede">I founded and host Jamference, a free AI game jam on itch.io with a new round every two weeks. In under two months it has gone from nothing to <b>112 games</b>, <b>876 player ratings</b>, a small but very active Discord of 72 members, and a core of returning builders who keep placing at the top.</p>
+        <p class="lede">I founded and host Jamference, a free AI game jam on itch.io with a new round every two weeks. In its first six rounds it has gone from nothing to <b>215 games</b>, <b>1,698 player ratings</b>, a small but very active Discord of 72 members, and a core of returning builders who keep placing at the top.</p>
         <h3>Why I started it</h3>
         <p>I'd been entering game jams for years. As AI tools got good, more and more of those jams started banning games made with AI. Rather than stop jamming, I set up my own: a jam where AI isn't just allowed, it's required, and everyone shows how they used it.</p>
         <h3>The brief I set myself</h3>
@@ -663,14 +664,16 @@ window.PORTFOLIO = {
         </ul>
         <h3>Results</h3>
         <ul>
-          <li><b>#1 Cat and Robot:</b> 36 games, 349 ratings</li>
+          <li><b>#1 Cat and Robot:</b> 35 games, 349 ratings</li>
           <li><b>#2 Crafting:</b> 37 games, 305 ratings</li>
-          <li><b>#3 Great Works of Art:</b> 27 games, 222 ratings</li>
-          <li><b>#4 Solarpunk:</b> 12 games so far; submissions close 20 November</li>
+          <li><b>#3 Great Works of Art:</b> 26 games, 222 ratings</li>
+          <li><b>#4 Solarpunk:</b> 32 games, 218 ratings; London Overgrown, my own entry, came 2nd</li>
+          <li><b>#5 The Game is Out to Get You:</b> 43 games, 336 ratings</li>
+          <li><b>#6 Tiny Worlds:</b> 42 games, 268 ratings</li>
         </ul>
-        <p>That's about <b>8 to 10 ratings per game</b> in every round, which is much higher than most jams this size, where many entries get only a handful. People don't just submit and leave; they play each other's games.</p>
+        <p>That's about <b>8 ratings per game</b> on average, which is much higher than most jams this size, where many entries get only a handful. People don't just submit and leave; they play each other's games.</p>
         <p>The same names keep coming back and keep getting better. sykoramade won #1 and came 2nd in #2. Santo came 2nd in #1 and #3 and made the most fun game of #3. QuantumWhisker won Use of AI in #1 and came 3rd in #2. A jam that brings back its strongest builders is a jam that works.</p>
-        <img src="devlogs/jamference/img/winners-card-jam-3.png" alt="Jamference #3 winners card: Starry Meows 1st, Spears of Exekias 2nd, Out of Frame 3rd, with category winners and 27 entries and 222 ratings">
+        <img src="devlogs/jamference/img/winners-card-jam-3.png" alt="Jamference #3 winners card: Starry Meows 1st, Spears of Exekias 2nd, Out of Frame 3rd, with category winners and 26 entries and 222 ratings">
         <h3>Iterating on the format</h3>
         <p>I treat the jam like a product and change it based on what each round shows:</p>
         <ul>
@@ -678,13 +681,13 @@ window.PORTFOLIO = {
           <li><b>Clearer restriction rules.</b> Mid-way through #4 I clarified that entrants must say on their game page that a lucky cat is hidden, so raters know to look for it.</li>
           <li><b>Restriction revealed early</b> for #5, which gives people more build time without moving the deadline, and lines up with the OpenGame.io jam so one game can enter both.</li>
           <li><b>Updates welcome during rating week</b>, so feedback from the videos and ratings can go straight back into the game.</li>
-          <li><b>First sponsor.</b> Xorin, an AI co-developer for Unity, is putting up $100 in prizes for #5 and $40 in credits for every entrant.</li>
+          <li><b>First sponsor.</b> Xorin, an AI co-developer for Unity, put up $100 in prizes for #5 and $40 in credits for every entrant.</li>
         </ul>
         <h3>How AI helps me run it</h3>
         <p>I run Jamference on my own, so AI does a lot of the production. Gemini makes the animated pixel-art key art GIF for each round. Claude, working as an agent, makes the promo videos for each new round, the short videos announcing the winners and spotlighting top games, and the restriction cards. That frees my time for the parts that need a person: writing the brief, playing every game, and talking to the community.</p>
         <img src="devlogs/jamference/img/promo-video-storyboard-jam-3.png" alt="Frames from the Jamference #3 promo video: a new jam is live, the theme Great Works of Art, the restriction No Text, one week to build it with AI, join at jamference.com">
         <h3>Playing by my own rules</h3>
-        <p>I make a game every round and it's rated alongside everyone else's. My Jamference #1 entry, <a href="project.html?p=kitty-kingdom">Kitty Kingdom</a>, was rated the <b>most fun game</b> of the jam, and I've kept developing it into a full roguelite. For #3's No Text rule I made <a href="project.html?p=starry-meows">Starry Meows</a>, which won the round. Entering my own jam keeps me honest about how hard the brief is.</p>
+        <p>I make a game every round and it's rated alongside everyone else's. My Jamference #1 entry, <a href="project.html?p=kitty-kingdom">Kitty Kingdom</a>, was rated the <b>most fun game</b> of the jam, and I've kept developing it into a full roguelite. For #3's No Text rule I made <a href="project.html?p=starry-meows">Starry Meows</a>, which won the round, and for #4 I made <a href="project.html?p=london-overgrown">London Overgrown</a>, which came 2nd. Entering my own jam keeps me honest about how hard the brief is.</p>
         <h3>What I've learned</h3>
         <ul>
           <li><b>Feedback is the product.</b> The rating system gets people to play each other's games, but the playthrough videos are what turn a one-off entrant into a regular.</li>
@@ -704,6 +707,8 @@ window.PORTFOLIO = {
           <li><b>Great Works of Art</b>, restriction No Text (Oct–Nov 2026)</li>
           <li><b>Solarpunk</b>, restriction Hidden Lucky Cat (Nov 2026)</li>
           <li><b>The Game is Out to Get You</b>, restriction Follow Open Game Rules (Nov–Dec 2026)</li>
+          <li><b>Tiny Worlds</b>, restriction Witty Narrator (Dec 2026)</li>
+          <li><b>Winter Traditions</b>, restriction DPad + 2 Buttons (Dec 2026–Jan 2027)</li>
         </ol>`
     },
     {
