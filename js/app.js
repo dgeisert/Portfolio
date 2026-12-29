@@ -12,25 +12,35 @@
 
   // ---------- what the home page shows, in order (slugs from js/data.js) ----------
   const HOME = {
-    protos: ["orion-ar-glasses", "object-locking-ai", "story-machine-ai", "play-machine", "another-like-that", "colocation-systems"],
+    products: ["story-machine-ai", "play-machine", "another-like-that"],
+    meta: ["object-locking-ai", "orion-ar-glasses", "colocation-systems"],
     filmLead: "speakeasy-revenge",
     films: ["lost-connection", "live-again", "metaverse-dance"],
-    games: ["cursor-party", "london-overgrown", "starry-meows", "hexagon-tactics", "severed-heads-united-hearts", "flicksync"],
+    games: ["kitty-kingdom", "london-overgrown", "starry-meows", "severed-heads-united-hearts", "hexagon-tactics", "cursor-party"],
+  };
+  // home-page blurbs for the evals section: what each game shows about bots, agents and testing.
+  // The case-study pages keep the blurb from js/data.js.
+  const NOTES = {
+    "kitty-kingdom": "A roguelite tower defence balanced by a headless autoplayer. It plays all 18 lands, scores every night and nudges the waves towards a difficulty curve I set.",
+    "london-overgrown": "An open-world RPG of real central London, built in 5 days. A story bot plays hundreds of random runs to prove every ending can be reached.",
+    "starry-meows": "A painted 3D platformer where bots walk every course and camera tests report numbers: frames with the cat hidden fell from 5.5% to 0%.",
+    "severed-heads-united-hearts": "LLM courtiers with memory, JSON actions and a forced-choice vote. The model does the talking; code decides the outcome.",
+    "hexagon-tactics": "Live generation inside a tactics game: a chained text-to-image pipeline with provider fallback, caching and one wave generated ahead.",
   };
   // reading order for the previous / next links on case-study pages
-  const ORDER = HOME.protos.concat(HOME.games, ["jamference", "kitty-kingdom", "ninja-legends"]);
+  const ORDER = HOME.products.concat(HOME.games, HOME.meta, ["jamference", "flicksync", "ninja-legends"]);
   // the hero graph: branch labels, each wired to one or two sketches. x and y are % of the graph area.
   const HERO = [
-    { label: "Prototypes", href: "#prototypes", x: 24, y: 10, kids: [
-      { slug: "orion-ar-glasses", title: "Orion AR messaging", note: "tested on the glasses themselves", x: 47, y: 0 },
-      { slug: "object-locking-ai", title: "Object locking AI", note: "Meta Connect demo in 3 months", x: 75, y: 10 } ] },
-    { label: "Video", href: "#video", x: 28, y: 38, kids: [
-      { slug: "speakeasy-revenge", title: "Speakeasy Revenge", note: "an AI feature film in 5 weeks", href: "#video", x: 47, y: 29 } ] },
-    { label: "AI products", href: "#prototypes", x: 26, y: 58, kids: [
-      { slug: "story-machine-ai", title: "Story Machine AI", note: "one-line idea to finished film", x: 75, y: 47 } ] },
-    { label: "AI games", href: "#games", x: 22, y: 82, kids: [
-      { slug: "flicksync", title: "Flicksync", note: "your voice is the controller", x: 47, y: 66 },
-      { slug: "hexagon-tactics", title: "Hexagon Tactics", note: "AI draws every unit as you play", x: 75, y: 75 } ] },
+    { label: "Agents", href: "#products", x: 24, y: 10, kids: [
+      { slug: "story-machine-ai", title: "Story Machine AI", note: "a Director running a crew of agents", x: 47, y: 0 },
+      { slug: "play-machine", title: "The Play Machine", note: "prompt to playable game, self-repairing", x: 75, y: 10 } ] },
+    { label: "AI at Meta", href: "#meta", x: 28, y: 38, kids: [
+      { slug: "object-locking-ai", title: "Object locking AI", note: "vision model to anchors to LLM", x: 47, y: 29 } ] },
+    { label: "Recommender", href: "#products", x: 26, y: 58, kids: [
+      { slug: "another-like-that", title: "Another Like That", note: "live in 3 weeks, evaluated offline", x: 75, y: 47 } ] },
+    { label: "Evals", href: "#evals", x: 22, y: 82, kids: [
+      { slug: "kitty-kingdom", title: "Kitty Kingdom", note: "a bot plays all 18 lands", x: 47, y: 66 },
+      { slug: "london-overgrown", title: "London Overgrown", note: "bots prove every ending", x: 75, y: 75 } ] },
   ];
 
   // ---------- building blocks ----------
@@ -50,15 +60,15 @@
   const facts = (p) => [["Year", p.year], ["Where", p.company], ["Role", p.role], ["Team", p.team], ["Timeline", p.timeline], ["Outcome", p.outcome]]
     .filter((r) => r[1]).map((r) => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join("");
 
-  function card(p, withCo) {
-    const h = href(p);
+  function card(p, withCo, note) {
+    const h = href(p), blurb = note || p.blurb;
     const meta = `<span class="meta">${withCo && p.company ? esc(p.company) + ", " : ""}${esc(p.year)}</span>`;
     if (p.kind === "film") {
       return `<article class="card film node">${media(p)}<div class="body"><div class="badges">${meta}${pill(p)}</div><h3>${esc(p.title)}</h3><p>${esc(p.blurb)}</p></div></article>`;
     }
     const inner = `${media(p, "", true)}<div class="body">
       <div class="badges">${meta}${pill(p)}</div>
-      <h3>${esc(p.title)}</h3><p>${esc(p.blurb)}</p>
+      <h3>${esc(p.title)}</h3><p>${esc(blurb)}</p>
       <ul class="tags" aria-label="Tags">${tags(p, 3)}</ul>
       ${h ? `<span class="go">${goLabel(p, h)}</span>` : ""}</div>`;
     return h ? `<a class="card node" href="${h}"${tgt(h)}>${inner}</a>` : `<article class="card node">${inner}</article>`;
@@ -70,10 +80,11 @@
 
   // ---------- home ----------
   if ($("#protos")) {
-    fill("#protos", HOME.protos, (p) => card(p, true));
-    fill("#film-lead", [HOME.filmLead], card);
-    fill("#film", HOME.films, card);
-    fill("#ai-games", HOME.games, (p) => card(p));
+    fill("#protos", HOME.products, (p) => card(p, true));
+    fill("#meta-work", HOME.meta, (p) => card(p));
+    fill("#film-lead", [HOME.filmLead], (p) => card(p));
+    fill("#film", HOME.films, (p) => card(p));
+    fill("#ai-games", HOME.games, (p) => card(p, false, NOTES[p.slug]));
     const rec = $("#recognition");
     if (rec) rec.innerHTML = D.recognition.map((r) => {
       const inner = `<b>${esc(r.title)}</b><span class="by">${esc(r.by)}</span><span class="note">${esc(r.note)}</span>`;
@@ -107,7 +118,7 @@
       el.innerHTML = `<p class="eyebrow">Not found</p><h1>That project doesn’t exist.</h1><div class="cta"><a class="btn" href="./">Back to the portfolio</a></div>`;
     } else {
       document.title = `${p.title} · David Geisert`;
-      const sec = p.kind === "game" ? ["games", "AI games"] : p.slug === "jamference" ? ["jamference", "Jamference"] : p.kind === "film" ? ["video", "films"] : ["prototypes", "prototypes"];
+      const sec = p.kind === "game" ? ["evals", "environments and evals"] : p.slug === "jamference" ? ["jamference", "Jamference"] : p.kind === "film" ? ["video", "films"] : /^Meta/.test(p.company || "") ? ["meta", "Meta work"] : p.kind === "product" ? ["products", "products"] : ["about", "work"];
       const links = (p.links || []).map((l, i) => `<a class="btn ${i ? "ghost" : ""}" href="${l.url}"${tgt(l.url)}>${esc(l.label)} ${arrow(l.url)}</a>`).join("");
       const rank = (x) => { const i = ORDER.indexOf(x.slug); return i < 0 ? 100 + D.projects.indexOf(x) : i; };
       const order = D.projects.filter((x) => x.body).sort((a, b) => rank(a) - rank(b));

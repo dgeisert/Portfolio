@@ -202,6 +202,14 @@ a.node:hover, a.node:focus-visible { transform: translate(-2px, -3px) rotate(-.3
 .film-notes b { color: var(--ink); }
 .film-notes a { color: var(--blue); font-weight: 600; }
 
+/* ---------- two lenses: product and engineering ---------- */
+.lens { padding: 0; }
+.lens .body { padding: clamp(22px, 3vw, 34px); }
+.lens-kind { margin: 0 0 6px; font: 450 17px/1.3 var(--hand); font-variation-settings: "INFM" 100; color: var(--blue); }
+.lens h3 { font-size: 26px; margin-bottom: 20px; }
+.lens .film-notes { margin: 0; padding: 0; list-style: none; }
+.lens .cta { margin-top: auto; padding-top: 28px; }
+
 /* ---------- jamference ---------- */
 .jam { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(28px, 5vw, 64px); padding: clamp(26px, 4vw, 48px); }
 .jam-text p { margin: 0 0 14px; color: var(--ink-2); }
@@ -334,6 +342,7 @@ a.node:hover, a.node:focus-visible { transform: translate(-2px, -3px) rotate(-.3
   .gnode.pill,   .gnode.thumb { width: auto; }
   .jam, .about-grid, .contact, .proj-grid, .film-lead { grid-template-columns: 1fr; }
   .three { grid-template-columns: repeat(2, 1fr); }
+  .two:has(.lens) { grid-template-columns: 1fr; }
   .steps { grid-template-columns: repeat(2, 1fr); }
   .mini-list { grid-template-columns: 1fr; }
   .rec-list li > a, .rec-list li > div { grid-template-columns: 1fr 24px; gap: 4px 16px; }

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>David Geisert – Resume (Software Engineer, Full Stack, Applied AI)</title>
+<style>
+@page{size:A4;margin:14mm 14mm 13mm}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,sans-serif;font-size:9.1pt;line-height:1.38;color:#141414;font-feature-settings:"ss02" 0}
+b{font-weight:600}
+a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1.4px solid #141414;padding-bottom:8px;margin-bottom:9px}
+h1{font-family:"Inter Display",Inter,sans-serif;font-weight:700;font-size:23pt;letter-spacing:-.025em;margin:0;line-height:1}
+.role{color:#c8400f;font-weight:600;font-size:10.4pt;margin-top:7px}
+.contact{text-align:right;font-size:8.7pt;line-height:1.55;color:#333}
+.contact b{color:#141414}
+p.sum{margin:0 0 6px;font-size:9.3pt}
+h2{color:#c8400f;font-size:10pt;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:10px 0 5px;padding-bottom:4px;border-bottom:1px solid #e3e3e3}
+h2 span{color:#555;font-weight:400;letter-spacing:0;text-transform:none;font-size:9.2pt}
+.awards{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;row-gap:3px}
+.awards div{padding-left:13px;text-indent:-13px}
+.awards div::before{content:"★";color:#c8400f;display:inline-block;width:13px;text-indent:0}
+ul{margin:0;padding:0;list-style:none}
+li{position:relative;padding-left:16px;margin:2px 0}
+li::before{content:"";position:absolute;left:2px;top:.62em;width:4px;height:4px;background:#c8400f;border-radius:1px}
+.job{display:flex;justify-content:space-between;margin-top:6px;break-after:avoid}
+.job .co{font-weight:600;font-size:10pt}
+.job .co span{font-weight:400;color:#555}
+.job .d{color:#555;font-size:8.7pt}
+table{border-collapse:collapse;width:100%}
+td{vertical-align:top;padding:1.5px 0}
+td.k{font-weight:600;width:140px}
+.edu{display:grid;grid-template-columns:.85fr 1.15fr;column-gap:22px}
+li,.awards div{break-inside:avoid}
+</style></head><body>
+<header>
+  <div><h1>David Geisert</h1><div class="role">Full-Stack AI Engineer · Agentic systems &amp; evals</div></div>
+  <div class="contact">London, UK · +44 07977 634555 · <b>dg@alumni.stanford.edu</b><br><b><a href="https://portfolio.geisert.me">portfolio.geisert.me</a></b> · <a href="https://dgeisert.itch.io">dgeisert.itch.io</a> · <a href="https://linkedin.com/in/dgeisert">linkedin.com/in/dgeisert</a></div>
+</header>
+<p class="sum">Hands-on engineer and prototyper with 14 years building and shipping software, from Unity and C# on VR headsets and AR glasses to React and Supabase platforms run by LLM agents. I build agentic pipelines, the interfaces people use to steer them, and the bots and evaluations that prove they work. As founder of Story Machine AI I owned the architecture of a multi-agent product through <b>16 months in production</b>. At Meta Reality Labs (IC6) I launched an AI prototyping framework adopted by <b>80+ projects</b>. I work AI-natively: I direct coding agents against written specs and make verification part of the system. <b>100+ games shipped</b> on web, mobile, headset and console.</p>
+
+<h2>Recognition</h2>
+<div class="awards">
+  <div><b>4th place</b>, Cursor 2.5-hour Hackathon, London 2025 (<i>Cursor Party</i>, built by directing AI coding)</div>
+  <div><b>Winner, Multimodal AI</b>, AI Tinkerers Demopalooza at MongoDB.local London, 2025</div>
+  <div><b>7th of 82</b>, Hugging Face Open Source AI Game Jam 2023 (<i>Hexagon Tactics</i>, live generation in-game)</div>
+  <div><b>Double winner</b>, ML &amp; AI and Innovative Entertainment, Creating Reality 2018 (<i>Flicksync</i>)</div>
+  <div><b>Primary inventor</b> on 2 US patents (US 20230259194, US 20240194040)</div>
+  <div><b>Multiple company awards</b> at Meta for executive GenAI demos on Orion AR glasses</div>
+</div>
+
+<h2>Experience</h2>
+<div class="job"><div class="co">Story Machine AI <span>· Founder &amp; CEO (product, design and architecture)</span></div><div class="d">Jun 2025 – Present</div></div>
+<ul>
+  <li><b>Multi-agent platform:</b> Designed and owned the architecture of an AI filmmaking product: a Director agent that runs specialist agents (research, casting, locations, photography, continuity, review) on a shared node canvas, where every output is an editable card and a run survives closing the tab. Built the MVP in about a month, then led 2 engineers through 16 months in production (about 2,700 commits) with live users and revenue. Rebuilt from Unity to React/Supabase for faster iteration.</li>
+  <li><b>Model routing and cost control:</b> Put image, video, voice and lipsync providers (Kling, Runway, Veo, Sora 2, Seedance, Flux, ElevenLabs and others) behind one workflow. The Director picks providers on cost, speed and quality, enforces per-project spending limits and refunds a failed render before retrying.</li>
+  <li><b>Verification built in:</b> With agents writing code quickly, checking became the bottleneck. Added an acceptance test that walks the full agent journey on a mock provider, and a nightly pipeline that collapses recorded errors into a bug list, has an agent open a fix as a pull request, and leaves the merge to a person.</li>
+  <li><b>Another Like That (recommender):</b> Product, design and architecture for a London events recommender, live in 3 weeks and shipped as one React codebase to web, iOS and Android (about 510 commits, 200+ database migrations, 34 backend functions, around 150 test files). Per-user k-means taste centroids with time decay, a ranker that blends similarity, quality, freshness and distance, and an offline evaluator that tests a new ranker against real saves.</li>
+  <li><b>Agentic data pipeline:</b> LLM extraction turns scraped pages into structured events, with every URL verified against its source after the model invented links. A nightly discovery agent searches for new venues, dedupes them and queues low-confidence finds for review.</li>
+  <li><b>The Play Machine (prompt to playable game):</b> Led product and design with one engineer (100+ shipped pull requests). AI-written Phaser games run in a locked-down sandbox; a heartbeat watchdog detects a frozen game in about 3 seconds, rolls back and asks the model to repair its own error up to three times. Every AI change is a commit that can be reverted or branched. Shipped with 8-player multiplayer, Stripe payments and a choice of Claude, Gemini, GPT or Grok.</li>
+  <li><b>Real-time generation:</b> Built a live AI video stream where audience comments changed the story on screen within about 6 seconds.</li>
+</ul>
+
+<div class="job"><div class="co">Meta Reality Labs <span>· Product Design Prototyper (IC6)</span></div><div class="d">Jul 2020 – May 2025</div></div>
+<ul>
+  <li><b>AI prototyping framework:</b> Pitched, built consensus for and launched a shared prototyping framework wrapping 20+ AI services and hundreds of models. Teams on 80+ projects adopted it to go from idea to working prototype in an hour.</li>
+  <li><b>Object locking for Meta Connect:</b> Led prototyping (team of 6, 3 months) of a pipeline from camera snapshot to cloud vision model to stable 6DoF anchors to an LLM on AR glasses. Locked from a snapshot rather than live tracking to keep drift down, and preferred a missed detection to a wrong lock.</li>
+  <li><b>Orion AR messaging:</b> Built every exploratory prototype in Unity and tested on the glasses themselves for 2 years, including simulated chatbot contacts that send text, images and voice notes so edge cases could be tested without backend work.</li>
+  <li><b>Mixed reality and colocation:</b> Lead designer and prototyper on room reconstruction for Quest and on safety systems for headsets sharing a space. Published colocation samples for external developers.</li>
+  <li><b>Mentorship and onboarding:</b> Rebuilt Unity developer onboarding as a structured course for new prototypers and ran the London Reality Labs demo fairs. Rated as exceeding expectations every cycle.</li>
+</ul>
+
+<div class="job"><div class="co">Coinflip Studios <span>· Co-Founder, Lead Designer &amp; Developer</span></div><div class="d">Jun 2018 – Jul 2020</div></div>
+<ul>
+  <li><b>Ninja Legends:</b> Led design and development of a fast melee VR game for standalone hardware. Passed an eight-week launch certification in which the game could not drop a frame, shipped on Quest, Rift, Steam and PSVR, and made over $1M.</li>
+  <li><b>Guessy Sketch:</b> Front-end developer, designer and PM on a Messenger Instant Game; a team of 4 shipped it in 5 weeks.</li>
+</ul>
+
+<div class="job"><div class="co">Rocket Tiger Studios <span>· Founder</span></div><div class="d">Jun 2017 – Jun 2018</div></div>
+<ul>
+  <li><b>Flicksync:</b> Lead developer on a voice-driven VR scene: streaming speech-to-text (IBM Watson) joined to Photon multiplayer, with scoring that tolerates recogniser errors. Later ported to Unity 2022 and Meta's Voice SDK for Quest and Android.</li>
+  <li><b>Comets Wake (SteamVR):</b> Procedural mesh and level generation for unlimited unique levels and objects.</li>
+</ul>
+
+<div class="job"><div class="co">Earlier <span>· Rocket Games, Cat Duo, Zynga</span></div><div class="d">Mar 2012 – Jun 2017</div></div>
+<ul>
+  <li><b>Rocket Games, Lead Systems Designer:</b> Built live-ops messaging (1M+ messages/day) and a competitive tournament system (retention up 5%, monetisation up 10%); product-managed 16 mobile games.</li>
+  <li><b>Cat Duo, Co-Founder:</b> Invented a cross-platform real-time local multiplayer system for a Kickstarter-funded companion app.</li>
+  <li><b>Zynga, Product Manager:</b> Led small feature teams on the Storyville games and streamlined internal tools to cut development time.</li>
+</ul>
+
+<h2>Environments, Agents &amp; Evals <span>· selected projects, more at portfolio.geisert.me</span></h2>
+<ul>
+  <li><b>Kitty Kingdom (2026):</b> A headless autoplayer plays all 18 lands, scores each night from 0 (nothing lost) to 1 (castle fell) and tunes waves towards a target difficulty curve. I documented where the bot's policy differs from real players and corrected for it by hand.</li>
+  <li><b>London Overgrown (2026):</b> An open-world RPG of real central London built in 5 days by directing Claude (about 38,000 lines of JavaScript and 3,700 of Python and Node tooling), from an OpenStreetMap pipeline. A story bot plays hundreds of randomised runs to prove every ending is reachable and nothing soft-locks; other scripts check reachability and mini-game win conditions.</li>
+  <li><b>Starry Meows (2026):</b> 1st of 27 at Jamference #3. Bots walk every course, and camera tests report numbers: frames with the player hidden fell from 5.5% to 0%, and one level went from 14,000 draw calls to about 200.</li>
+  <li><b>Severed Heads, United Hearts (2023):</b> LLM agents as the core mechanic: personas with memory, JSON actions (speak, stay silent, leave) and a forced-choice score, with code rather than the model deciding outcomes.</li>
+  <li><b>Hexagon Tactics (2023):</b> In-game generation chain (LLM to Stable Diffusion to background removal) with provider fallback, disk caching and generation one wave ahead so players never wait.</li>
+</ul>
+
+<h2>Skills</h2>
+<table>
+  <tr><td class="k">Languages &amp; stack</td><td>JavaScript (React, Node, three.js, Phaser, WebGL), C# (Unity), Python (tooling), HTML/CSS, Supabase (Postgres, backend functions), Stripe, iOS and Android builds</td></tr>
+  <tr><td class="k">AI systems</td><td>Multi-agent orchestration, structured output, model and provider routing, LLM extraction pipelines, embeddings and vector similarity, speech recognition and TTS, image, video and audio generation</td></tr>
+  <tr><td class="k">Environments &amp; evals</td><td>Simulated game environments, headless bots and autoplayers, acceptance tests for agent journeys, offline ranking evaluation, automated checks on generated output, telemetry</td></tr>
+  <tr><td class="k">Ways of working</td><td>Claude Code, Cursor and Codex against written specs and agent guides, rapid prototyping, on-device testing (Quest, Orion), specs for engineers, mentoring and onboarding</td></tr>
+</table>
+
+<h2>Education &amp; Community</h2>
+<div class="edu">
+  <div><b>M.S. Environmental Engineering</b>, Stanford University<br><b>B.S. Polymer Fiber Engineering</b>, Georgia Tech</div>
+  <div>Admissions judge and mentor, StartX (Stanford accelerator), 2021–present<br>Writer, OnceUponAnAlgorithm.org; 2 AI-illustrated books (2023)</div>
+</div>
+</body></html>

@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>David Geisert · Design prototyper for AI, AR and video</title>
-<meta name="description" content="David Geisert: design prototyper in London. Five years prototyping AI and AR at Meta Reality Labs, founder of the AI filmmaking platform Story Machine AI, and 200+ prototypes built.">
-<meta property="og:title" content="David Geisert · Design prototyper for AI, AR and video">
-<meta property="og:description" content="I turn rough ideas into prototypes people can try, in hours or days.">
+<title>David Geisert · Agentic AI products, built and shipped</title>
+<meta name="description" content="David Geisert: AI product leader and full-stack builder in London. Founder of Story Machine AI, a multi-agent product in production for 16 months, after five years prototyping AI at Meta Reality Labs.">
+<meta property="og:title" content="David Geisert · Agentic AI products, built and shipped">
+<meta property="og:description" content="I take AI agents from prototype to production, and build the evals that prove they work.">
 <meta property="og:image" content="https://portfolio.geisert.me/assets/img/og.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/shantell-sans.woff2" as="font" type="font/woff2" crossorigin>
@@ -20,16 +20,18 @@
     <a class="brand" href="./" aria-label="David Geisert, home"><span class="brand-mark">DG</span><span class="brand-name">David Geisert</span></a>
     <nav aria-label="Primary">
       <ul class="links" id="menu">
-        <li><a href="#prototypes">Prototypes</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#evals">Evals</a></li>
+        <li><a href="#meta">Meta</a></li>
         <li><a href="#video">Video</a></li>
-        <li><a href="#games">AI games</a></li>
         <li><a href="#jamference">Jamference</a></li>
         <li><a href="#about">About</a></li>
-        <li class="menu-only"><a href="resume/David_Geisert_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+        <li class="menu-only"><a href="resume/DavidGeisertResume-Meta-PM-AgentEnablement.pdf" target="_blank" rel="noopener">Resume: product (PDF)</a></li>
+        <li class="menu-only"><a href="resume/DavidGeisertResume-Meta-SWE-FullStackAppliedAI.pdf" target="_blank" rel="noopener">Resume: engineering (PDF)</a></li>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn small ghost hide-sm" href="resume/David_Geisert_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="btn small ghost hide-sm" href="#roles">Resumes</a>
       <a class="btn small" href="#contact">Get in touch</a>
       <button class="menu-btn" aria-controls="menu" aria-expanded="false" aria-label="Open menu"><span class="bars" aria-hidden="true"></span></button>
     </div>
@@ -39,40 +41,94 @@
 <main id="main">
 <section class="hero wrap" aria-labelledby="hero-title">
   <div class="hero-text">
-    <p class="eyebrow">David Geisert, design prototyper in London</p>
-    <h1 id="hero-title">I turn rough ideas into prototypes people can try, in hours or days.</h1>
-    <p class="sub">I spent five years as a product design prototyper at Meta Reality Labs, building AI and AR experiences for Orion glasses and Quest. Then I founded Story Machine AI, an AI filmmaking platform, and made films with it to find out where it breaks.</p>
+    <p class="eyebrow">David Geisert, AI product leader and full-stack builder in London</p>
+    <h1 id="hero-title">I take AI agents from prototype to production, and build the <em>evals that prove they work.</em></h1>
+    <p class="sub">I founded Story Machine AI and ran a multi-agent filmmaking product in production for 16 months, with live users and revenue. Before that I spent five years at Meta Reality Labs prototyping AI on Orion glasses and Quest, where teams on 80+ projects adopted the AI prototyping platform I launched.</p>
     <div class="cta">
-      <a class="btn" href="#prototypes">See the prototypes</a>
-      <a class="btn ghost" href="#video">Watch the films</a>
+      <a class="btn" href="#products">See the agentic products</a>
+      <a class="btn ghost" href="#evals">How I test them</a>
     </div>
     <p class="worked"><span>Worked with</span> Meta Reality Labs, Story Machine AI, Coinflip Studios, Rocket Games, Zynga</p>
-    <p class="worked"><span>I prototype with</span> Unity, browser JavaScript, Cursor and Claude, LLM agents, and image, video and music generation</p>
+    <p class="worked"><span>I build with</span> React, Supabase, JavaScript, Unity (C#), Python tooling, LLM agents, and Claude Code, Cursor and Codex</p>
   </div>
-  <!-- Filled in by js/app.js: a portrait wired to five pieces of work. Drag the nodes. -->
+  <!-- Filled in by js/app.js: a portrait wired to six pieces of work. Drag the nodes. -->
   <div class="graph" id="hero-graph" data-graph aria-label="A map of selected work"></div>
   <dl class="stats">
-    <div><dt>200+</dt><dd>prototypes built</dd></div>
+    <div><dt>16 months</dt><dd>running a multi-agent product in production</dd></div>
+    <div><dt>80+ projects</dt><dd>adopted my AI prototyping platform at Meta</dd></div>
+    <div><dt>3 weeks</dt><dd>from concept to a live recommender</dd></div>
     <div><dt>5 years</dt><dd>prototyping AI and AR at Meta</dd></div>
-    <div><dt>5 weeks</dt><dd>to make a full AI feature film</dd></div>
-    <div><dt>2.5 hours</dt><dd>to build a game at the Cursor hackathon</dd></div>
-    <div><dt>14 years</dt><dd>experience in tech</dd></div>
+    <div><dt>14 years</dt><dd>shipping products, 100+ games among them</dd></div>
   </dl>
 </section>
 
-<section id="prototypes" class="section wrap" aria-labelledby="proto-title" data-graph data-wire="grid">
+<section id="roles" class="section wrap" aria-labelledby="roles-title">
   <div class="sec-head">
-    <h2 id="proto-title">Prototypes and products</h2>
-    <p class="sec-intro">AR glasses work at Meta, then AI products I designed and built as a founder. Each case study covers the question, what I built and what changed because of it.</p>
+    <h2 id="roles-title">Product and engineering, in one person</h2>
+    <p class="sec-intro">I decide what an agent should do and I build it. Here is the same work from each side, with a resume for each.</p>
+  </div>
+  <div class="grid two" data-graph data-wire="chain">
+    <article class="card node lens">
+      <div class="body">
+        <p class="lens-kind">Product</p>
+        <h3>Taking agents from prototype to production</h3>
+        <ul class="film-notes">
+          <li><b>Shipped and operated.</b> Story Machine ran for 16 months with live users and revenue, built around a Director agent and its crew of specialists.</li>
+          <li><b>Autonomy is a setting.</b> Three involvement levels tie how much the agent does to how much the user is willing to spend.</li>
+          <li><b>Evaluation comes first.</b> An acceptance test for the whole agent journey, offline evaluation of a new ranker before launch, and a rule for which bugs a machine may fix.</li>
+          <li><b>Partners and executives.</b> A feature film made with ByteDance, and GenAI demos for Meta’s Board and partner executives.</li>
+        </ul>
+        <div class="cta"><a class="btn" href="resume/DavidGeisertResume-Meta-PM-AgentEnablement.pdf" target="_blank" rel="noopener">Product resume (PDF)</a><a class="btn ghost" href="project.html?p=story-machine-ai">Story Machine case study</a></div>
+      </div>
+    </article>
+    <article class="card node lens">
+      <div class="body">
+        <p class="lens-kind">Engineering</p>
+        <h3>Full-stack systems for AI agents</h3>
+        <ul class="film-notes">
+          <li><b>Full stack.</b> One React codebase shipped to web, iOS and Android on Supabase: 200+ database migrations, 34 backend functions and around 150 test files.</li>
+          <li><b>Agentic pipelines.</b> A Director that picks model providers on cost, speed and quality, and LLM extraction where every URL is checked against its source.</li>
+          <li><b>Environments and bots.</b> A headless autoplayer that tunes difficulty across 18 lands, and a story bot that plays hundreds of runs to prove every ending can be reached.</li>
+          <li><b>Built to recover.</b> A watchdog spots a frozen AI-written game in about 3 seconds, rolls back and has the model fix its own error.</li>
+        </ul>
+        <div class="cta"><a class="btn" href="resume/DavidGeisertResume-Meta-SWE-FullStackAppliedAI.pdf" target="_blank" rel="noopener">Engineering resume (PDF)</a><a class="btn ghost" href="project.html?p=another-like-that">Recommender case study</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="products" class="section wrap" aria-labelledby="proto-title" data-graph data-wire="grid">
+  <div class="sec-head">
+    <h2 id="proto-title">Agentic products in production</h2>
+    <p class="sec-intro">Three AI products I designed, architected and shipped as a founder, with small teams and coding agents. Each case study covers the system design, the decisions and what I learned from running it.</p>
     <i class="port" data-hub></i>
   </div>
   <div id="protos" class="grid three"></div>
 </section>
 
+<section id="evals" class="section wrap" aria-labelledby="games-title" data-graph data-wire="grid">
+  <div class="sec-head">
+    <h2 id="games-title">Environments, agents and evals</h2>
+    <p class="sec-intro">Games are my test environments. In these, bots play the game to tune and verify it, LLM agents are the mechanic, or generation runs live while you play. A coding agent wrote most of the 2026 ones while I directed and checked the work.</p>
+    <i class="port" data-hub></i>
+  </div>
+  <div id="ai-games" class="grid three"></div>
+  <p class="sub-head"><a class="text-link" href="https://dgeisert.itch.io" target="_blank" rel="noopener">All my games on itch.io <span aria-hidden="true">↗</span></a></p>
+</section>
+
+<section id="meta" class="section wrap" aria-labelledby="meta-title" data-graph data-wire="grid">
+  <div class="sec-head">
+    <h2 id="meta-title">AI at Meta Reality Labs</h2>
+    <p class="sec-intro">Five years as a product design prototyper (IC6) on Orion glasses and Quest. I also pitched and launched a shared prototyping framework of 20+ AI services, which teams on 80+ projects used to get from idea to working prototype in an hour.</p>
+    <i class="port" data-hub></i>
+  </div>
+  <div id="meta-work" class="grid three"></div>
+</section>
+
 <section id="video" class="section wrap" aria-labelledby="video-title">
   <div class="sec-head">
     <h2 id="video-title">Film and video</h2>
-    <p class="sec-intro">I make films with generative video tools, and I built a platform for making them. A full production finds the breaks that a demo never does.</p>
+    <p class="sec-intro">I use my own product at full scale. Making whole films with Story Machine finds the breaks that a demo never does, and each one became a product decision.</p>
   </div>
   <div class="film-lead">
     <div id="film-lead"></div>
@@ -85,16 +141,6 @@
   </div>
   <div id="film" class="grid three" data-graph data-wire="chain"></div>
   <p class="sub-head"><a class="text-link" href="https://www.youtube.com/channel/UCEsiDbUcRPLOxGqJgpoBZKg" target="_blank" rel="noopener">More on YouTube <span aria-hidden="true">↗</span></a></p>
-</section>
-
-<section id="games" class="section wrap" aria-labelledby="games-title" data-graph data-wire="grid">
-  <div class="sec-head">
-    <h2 id="games-title">Games as AI prototypes</h2>
-    <p class="sec-intro">Game jams are where I test new AI tools against a clock. In these, AI is either the mechanic or it built the whole game while I directed.</p>
-    <i class="port" data-hub></i>
-  </div>
-  <div id="ai-games" class="grid three"></div>
-  <p class="sub-head"><a class="text-link" href="https://dgeisert.itch.io" target="_blank" rel="noopener">All my games on itch.io <span aria-hidden="true">↗</span></a></p>
 </section>
 
 <section id="jamference" class="section wrap" aria-labelledby="jam-title">
@@ -129,10 +175,11 @@
   </div>
   <div class="about-grid">
     <div class="about-text">
-      <p class="lede">At Meta Reality Labs I spent five years as a product design prototyper (IC6), building AI and AR experiences for Orion glasses and Quest and taking them from idea to executive demo.</p>
-      <p>After Meta I founded Story Machine AI, where I designed and built an AI filmmaking platform, a game-creation tool and a London events recommender, with small teams and AI coding agents.</p>
-      <p>I started out as a game designer: product manager at Zynga, lead systems designer at Rocket Games, then co-founder of the studio behind <a href="project.html?p=ninja-legends">Ninja Legends</a>, where a prototype built in a few weeks got us the meeting that put the game on Quest.</p>
-      <p>My process is to <b>get it working fast, put it in front of people, and simplify ruthlessly</b>.</p>
+      <p class="lede">I work where product and engineering meet: I decide what an AI agent should do, build it, and prove that it works before anyone relies on it.</p>
+      <p>At Story Machine AI I designed and architected a multi-agent filmmaking platform, a game-creation tool and a London events recommender, and ran them in production with small teams and AI coding agents.</p>
+      <p>Before that I spent five years at Meta Reality Labs as a product design prototyper (IC6), building AI and AR experiences for Orion glasses and Quest and taking them from idea to executive demo.</p>
+      <p>I started in product: product manager at Zynga, lead systems designer at Rocket Games, then co-founder and lead developer of the studio behind <a href="project.html?p=ninja-legends">Ninja Legends</a>, one of the first games on Quest after launch.</p>
+      <p>My process is to <b>get it working fast, put it in front of people, measure it, and simplify ruthlessly</b>.</p>
     </div>
     <div class="about-side">
       <h3>Community</h3>
@@ -149,8 +196,8 @@
 <section id="contact" class="section wrap" aria-labelledby="contact-title">
   <div class="contact">
     <div>
-      <h2 id="contact-title">Got an idea that needs a prototype? Let’s talk.</h2>
-      <p class="sub">I’m happy to talk about prototyping roles, AI and generative video tools, or Jamference.</p>
+      <h2 id="contact-title">Building agents that have to work in production? Let’s talk.</h2>
+      <p class="sub">I’m looking for product and engineering roles on agentic AI in London. I’m also happy to talk about evals, generative video or Jamference.</p>
     </div>
     <div class="contact-actions">
       <div class="email-row">
@@ -162,7 +209,8 @@
         <li><a href="https://www.youtube.com/channel/UCEsiDbUcRPLOxGqJgpoBZKg" target="_blank" rel="noopener">YouTube <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://dgeisert.itch.io" target="_blank" rel="noopener">itch.io <span aria-hidden="true">↗</span></a></li>
         <li><a href="https://geisert.me" target="_blank" rel="noopener">Blog <span aria-hidden="true">↗</span></a></li>
-        <li><a href="resume/David_Geisert_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+        <li><a href="resume/DavidGeisertResume-Meta-PM-AgentEnablement.pdf" target="_blank" rel="noopener">Resume: product (PDF)</a></li>
+        <li><a href="resume/DavidGeisertResume-Meta-SWE-FullStackAppliedAI.pdf" target="_blank" rel="noopener">Resume: engineering (PDF)</a></li>
       </ul>
     </div>
   </div>
