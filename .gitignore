@@ -1,0 +1,7 @@
+# Stays on this Mac only
+/possible roles/
+/CASE_STUDIES.md
+/devlogs/*/notes.md
+/resume/*
+# The resumes the site links to
+!/resume/David_Geisert_Resume*.pdf
